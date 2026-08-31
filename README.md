@@ -1,16 +1,38 @@
-## Hi there 👋
+### ✧ 五河川 / tousatoshi
 
-<!--
-**tousatoshi/tousatoshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 「 在硅基与灵魂的边界，观测群星的微光。 」
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌌 核心矩阵 & 基础设施 (Core Projects)
+
+- 🚀 **[VisuForge](https://visuforge.top/)**：AI 原生 ACGN 互动内容基础设施 / 零代码互动叙事与跨维终端引擎。
+- ✦ **[StarLight Laboratory](https://starlight-lab.com/)**：探索人工自我、数字灵魂演进（Project E.V.E.）与共生灵魂智能（SSI）。
+- ◆ **[Yugenova](https://github.com/tousatoshi/Yugenova)**：开源 ACGN 综合社区应用，融合动画、音乐、小说与 Galgame。
+
+---
+
+#### 🎨 创作物 & 声学共鸣 (Creations & Audio)
+
+- 🖼️ **[AI Illustration Portfolio](https://portfolio.itsukawa.top/)**：五河川个人视觉作品集。
+- 🎵 **[五河川 Apple Music 艺人主页](https://music.apple.com/cn/artist/%E4%BA%94%E6%B2%B3%E5%B7%9D/1749607761)**：原创电音与 ReBIRTH 音乐系列（*L∞p* / *世界宣言* / *愛と希望の残響*）。
+- 🌐 **[五河川个人传送门](https://itsukawa.top/)**：全方位作品、研究与轻小说阅读索引。
+
+---
+
+#### 🛠️ 技术栈与领域 (Tech & Focus)
+
+- **Languages & Frameworks**：TypeScript, Python, Kotlin, Vue / React, Node.js
+- **AI & Systems**：Agent Memory Frameworks, Cloud Run, Cloudflare R2, LLM Local Orchestration
+- **Audio & Creative**：Synthesizer V Studio Pro, Digital Audio Production
+
+---
+
+#### 📫 联络与社交索引 (Connect)
+
+<p>
+  <a href="https://itsukawa.top/"><img src="https://img.shields.io/badge/Portal-itsukawa.top-4A90E2?style=flat-square&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://visuforge.top/"><img src="https://img.shields.io/badge/Engine-VisuForge-5C6BC0?style=flat-square" /></a>
+  <a href="https://starlight-lab.com/"><img src="https://img.shields.io/badge/Lab-StarLight-7E57C2?style=flat-square" /></a>
+  <a href="https://music.apple.com/cn/artist/%E4%BA%94%E6%B2%B3%E5%B7%9D/1749607761"><img src="https://img.shields.io/badge/Apple_Music-五河川-FA243C?style=flat-square&logo=apple-music&logoColor=white" /></a>
+</p>
