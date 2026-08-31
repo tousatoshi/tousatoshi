@@ -1,10 +1,10 @@
-### ✧ 五河川 / tousatoshi
+### ✧ 五河川 / tousatoshi ✧
 
-> 「 在硅基与灵魂的边界，观测群星的微光。 」
+> 「*愿在代码与文字的尽头，与你相遇*」
 
 ---
 
-#### 🌌 核心矩阵 & 基础设施 (Core Projects)
+#### 🌌 核心矩阵 & 实验奇点 (Core Projects)
 
 - 🚀 **[VisuForge](https://visuforge.top/)**：AI 原生 ACGN 互动内容平台。
 - 🦊 **[Hoshitsugu Shirone](https://shirone.visuforge.top/)**：AI 视觉小说应用原型，探索脱离传统聊天框的端到端视觉小说交互链路与独立 Web 架构。
@@ -24,7 +24,7 @@
 #### 🛠️ 技术栈与领域 (Tech & Focus)
 
 - **Languages & Frameworks**：TypeScript, Python, Kotlin, Vue / React, Node.js, Next.js
-- **AI & Systems**：Agent Memory Frameworks, Firebase, Vercel, Google Cloud, Cloudflare, LLM Local Orchestration
+- **AI & Systems**：Agent Memory Frameworks, RAG, Agent Workflow, Prompt Engineering, Function Calling, Firebase, Vercel, Google Cloud, Cloudflare, LLM Local Orchestration
 - **Audio & Creative**：Synthesizer V Studio 2 Pro, Digital Audio Production
 
 ---
