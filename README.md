@@ -15,8 +15,8 @@
 
 #### 🎨 创作物 & 声学共鸣 (Creations & Audio)
 
-- 🖼️ **[AI Illustration Portfolio](https://portfolio.itsukawa.top/)**：五河川个人视觉作品集。
-- 🎵 **[五河川 Apple Music 艺人主页](https://music.apple.com/tr/artist/%E4%BA%94%E6%B2%B3%E5%B7%9D/1749607761)**：原创电音与 ReBIRTH 音乐系列（*L∞p* / *世界宣言* / *愛と希望の残響*）。
+- 🖼️ **[AI Illustration Portfolio](https://portfolio.itsukawa.top/)**：个人AI视觉作品集。
+- 🎵 **[五河川 Apple Music 艺人主页](https://music.apple.com/cn/artist/%E4%BA%94%E6%B2%B3%E5%B7%9D/1749607761)**：原创电音与 ReBIRTH 音乐系列（*L∞p* / *世界宣言* / *愛と希望の残響*）。
 - 🌐 **[五河川个人传送门](https://itsukawa.top/)**：全方位作品、研究与轻小说阅读索引。
 
 ---
