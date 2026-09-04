@@ -7,7 +7,7 @@
 #### 🌌 核心矩阵 & 实验奇点 (Core Projects)
 
 - 🚀 **[VisuForge](https://visuforge.top/)**：AI 原生 ACGN 互动内容平台。
-- 🦊 **[Hoshitsugu Shirone](https://shirone.visuforge.top/)**：AI 视觉小说应用原型，探索脱离传统聊天框的端到端视觉小说交互链路与独立 Web 架构。
+- 🦊 **[Hoshitsugu Shirone](https://shirone.visuforge.top/)**：AI 视觉小说应用，探索脱离传统聊天框的端到端视觉小说交互链路与独立 Web 架构。
 - ✦ **[StarLight Laboratory](https://starlight-lab.com/)**：探索人工自我、数字灵魂演进（Project E.V.E.）与共生灵魂智能（SSI）。
 - ◆ **[Yugenova](https://github.com/tousatoshi/Yugenova)**：开源 ACGN 综合社区应用，融合动画、音乐、小说与 Galgame。
 
