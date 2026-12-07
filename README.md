@@ -62,7 +62,7 @@
   <a href="https://shirone.visuforge.top/"><img src="https://img.shields.io/badge/Prototype-Shirone-EC407A?style=flat-square" /></a>
   <a href="https://starlight-lab.com/"><img src="https://img.shields.io/badge/Lab-StarLight-7E57C2?style=flat-square" /></a>
   <a href="https://portfolio.itsukawa.top/"><img src="https://img.shields.io/badge/Portfolio-Gallery-26A69A?style=flat-square" /></a>
-  <a href="https://music.apple.com/cn/artist/%E4%BA%94%E6%B2%B3%E5%B7%9D/1749607761"><img src="https://img.shields.io/badge/Apple_Music-五河川-FA243C?style=flat-square&logo=apple-music&logoColor=white" /></a>
+  <a href="https://music.apple.com/us/artist/%E4%BA%94%E6%B2%B3%E5%B7%9D/1749607761"><img src="https://img.shields.io/badge/Apple_Music-五河川-FA243C?style=flat-square&logo=apple-music&logoColor=white" /></a>
 </p>
 
 <p>
