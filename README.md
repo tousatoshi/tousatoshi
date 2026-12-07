@@ -35,9 +35,9 @@
   <a href="https://portfolio.itsukawa.top/"><img src="https://portfolio.itsukawa.top/cdn-cgi/image/quality=85,format=webp/https://assets.visuforge.top/itsukawa/Character%20Illustration%2006.png" width="32%" alt="Character Illustration 06" /></a>
   <a href="https://portfolio.itsukawa.top/"><img src="https://portfolio.itsukawa.top/cdn-cgi/image/quality=85,format=webp/https://assets.visuforge.top/itsukawa/Character%20Illustration%2004.png" width="32%" alt="Character Illustration 04" /></a>
   <a href="https://portfolio.itsukawa.top/"><img src="https://portfolio.itsukawa.top/cdn-cgi/image/quality=85,format=webp/https://assets.visuforge.top/itsukawa/Character%20Illustration%2007.png" width="32%" alt="Character Illustration 07" /></a>
+  <br /><br />
+  <a href="https://portfolio.itsukawa.top/"><img src="./assets/voice-player.svg" alt="Voice Theater" width="100%" /></a>
 </div>
-
-[![Voice Theater](assets/voice-player.svg)](https://portfolio.itsukawa.top/)
 
 <p align="center">
   <img src="./assets/divider.svg" alt="divider" width="100%" />
