@@ -1,0 +1,33 @@
+<svg width="840" height="28" viewBox="0 0 840 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divLeft" x1="40" y1="14" x2="396" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E26D7E" stop-opacity="0" />
+      <stop offset="65%" stop-color="#E26D7E" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#F2A93B" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="divRight" x1="444" y1="14" x2="800" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2A93B" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#E26D7E" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#E26D7E" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <line x1="40" y1="14" x2="396" y2="14" stroke="url(#divLeft)" stroke-width="1.2" />
+  <line x1="444" y1="14" x2="800" y2="14" stroke="url(#divRight)" stroke-width="1.2" />
+
+  
+  <circle cx="404" cy="14" r="1.6" fill="#E26D7E" />
+  <circle cx="436" cy="14" r="1.6" fill="#E26D7E" />
+
+  
+  <path d="M420 5 L422.4 11.6 L429 14 L422.4 16.4 L420 23 L417.6 16.4 L411 14 L417.6 11.6 Z" fill="#F2A93B">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" repeatCount="indefinite" />
+  </path>
+
+  
+  <circle cx="40" cy="14" r="2.2" fill="#F2A93B">
+    <animate attributeName="cx" values="60;780" dur="3.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;0.95;0.95;0" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+</svg>
