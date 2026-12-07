@@ -2,7 +2,6 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    # 每天 UTC 00:00（北京时间 08:00）自动刷新一次
     - cron: "0 0 * * *"
   workflow_dispatch:
 
@@ -13,12 +12,12 @@ jobs:
 
     steps:
       - name: Generate GitHub Contributions Grid Snake SVG
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            "dist/github-snake.svg?palette=github-light&color_snake=#E26D7E&color_dots=#ebedf0,#fdedc4,#fbd888,#f7c14d,#F2A93B"
-            "dist/github-snake-dark.svg?palette=github-dark&color_snake=#E26D7E&color_dots=#161b22,#4d3818,#855d20,#bd832b,#F2A93B"
+            dist/github-snake.svg?palette=github-light&color_snake=#E26D7E&color_dots=#ebedf0,#fdedc4,#fbd888,#f7c14d,#F2A93B
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#E26D7E&color_dots=#161b22,#4d3818,#855d20,#bd832b,#F2A93B
 
       - name: Push Snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
