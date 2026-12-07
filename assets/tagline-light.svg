@@ -1,0 +1,24 @@
+<svg width="680" height="86" viewBox="0 0 680 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="titleGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#24292F" />
+      <stop offset="52%" stop-color="#C94A60" />
+      <stop offset="100%" stop-color="#B87314" />
+    </linearGradient>
+    <linearGradient id="lineGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C94A60" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C94A60" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#B87314" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <text x="340" y="34" text-anchor="middle" fill="url(#titleGradLight)" font-family="&#39;Noto Serif SC&#39;, &#39;Songti SC&#39;, &#39;Playfair Display&#39;, Georgia, serif" font-size="21" font-weight="600" letter-spacing="3">
+    ✦ 愿在代码与文字的尽头，与你相遇 ✦
+  </text>
+
+  <line x1="110" y1="50" x2="570" y2="50" stroke="url(#lineGradLight)" stroke-width="1" />
+
+  <text x="340" y="72" text-anchor="middle" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.6">
+    AI NATIVE BUILDER  ·  AIRP  ·  EMOTIONAL COMPANIONSHIP  ·  MULTIMODAL
+  </text>
+</svg>
