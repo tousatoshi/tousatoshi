@@ -14,10 +14,11 @@
 
 #### 🌌 核心矩阵 & 实验奇点 (Core Projects)
 
-- 🚀 **[VisuForge](https://visuforge.top/)**：AI 原生 ACGN 互动内容平台。
+- 🚀 **[VisuForge](https://visuforge.top/)**：AI 角色陪伴与多模态互动创作平台。
 - 💫 **Bondly**：AI 角色全生命周期记忆与羁绊微服务（已接入 VisuForge），基于多层认知记忆体系与确定性情感成长规则，赋予角色持久记忆、情绪起伏与真实人设边界。
-- 🎙️ **[VisuForge Voice Fusion Lab](https://github.com/tousatoshi/vf-voice-lab)**：开源零样本多音色融合与声音资产管理平台，支持多参考音色比例融合及潜在声学空间多维微调，提供稳定可控的角色专属声线。
-- 🦊 **[Hoshitsugu Shirone](https://shirone.visuforge.top/)**：AI 视觉小说应用，探索脱离传统聊天框的端到端视觉小说交互链路与独立 Web 架构。
+- 🎙️ **VisuForge Voice Platform**：自有语音合成平台与声音资产体系（已接入 VisuForge 生态），支持多引擎调度、零样本克隆与多音色融合；其中声音融合与资产管理部分已开源为 **[Voice Fusion Lab](https://github.com/tousatoshi/vf-voice-lab)**。
+- 🔀 **VF-ROUTER**：统一 AI 模型智能路由网关（已接入 VisuForge 与 Bondly），支持场景化调度、会话粘性与异常熔断切换。
+- 🦊 **[Hoshitsugu Shirone](https://shirone.visuforge.top/)**：AI 视觉小说互动应用，探索脱离传统聊天框的动态演出与独立 Web 交互闭环，作为 VisuForge 新交互试验田。
 - ✦ **[StarLight Laboratory](https://starlight-lab.com/)**：探索人工自我、数字灵魂演进（Project E.V.E.）与共生灵魂智能（SSI）。
 - ◆ **[Yugenova](https://github.com/tousatoshi/Yugenova)**：开源 ACGN 综合社区应用，融合动画、音乐、小说与 Galgame。
 
