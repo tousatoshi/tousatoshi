@@ -2,14 +2,14 @@
   <a href="https://itsukawa.top/"><img src="https://portfolio.itsukawa.top/cdn-cgi/image/quality=90,format=webp/https://assets.visuforge.top/itsukawa/banner.jpg" alt="五河川 / tousatoshi" width="100%" /></a>
   <br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tagline.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tagline-light.svg" />
-    <img src="./assets/tagline.svg" alt="愿在代码与文字的尽头，与你相遇" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/tagline.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/tagline-light.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/tagline.svg" alt="愿在代码与文字的尽头，与你相遇" width="100%" />
   </picture>
 </div>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/divider.svg" alt="divider" width="100%" />
 </p>
 
 #### 🌌 核心矩阵 & 实验奇点 (Core Projects)
@@ -23,7 +23,7 @@
 - ◆ **[Yugenova](https://github.com/tousatoshi/Yugenova)**：开源 ACGN 综合社区应用，融合动画、音乐、小说与 Galgame。
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/divider.svg" alt="divider" width="100%" />
 </p>
 
 #### 🎨 创作物 & 声学共鸣 (Creations & Audio)
@@ -37,11 +37,11 @@
   <a href="https://portfolio.itsukawa.top/"><img src="https://portfolio.itsukawa.top/cdn-cgi/image/quality=85,format=webp/https://assets.visuforge.top/itsukawa/Character%20Illustration%2004.png" width="32%" alt="Character Illustration 04" /></a>
   <a href="https://portfolio.itsukawa.top/"><img src="https://portfolio.itsukawa.top/cdn-cgi/image/quality=85,format=webp/https://assets.visuforge.top/itsukawa/Character%20Illustration%2007.png" width="32%" alt="Character Illustration 07" /></a>
   <br /><br />
-  <a href="https://portfolio.itsukawa.top/"><img src="./assets/voice-player.svg" alt="Voice Theater" width="100%" /></a>
+  <a href="https://portfolio.itsukawa.top/"><img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/voice-player.svg" alt="Voice Theater" width="100%" /></a>
 </div>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/divider.svg" alt="divider" width="100%" />
 </p>
 
 #### 🛠️ 技术栈与领域 (Tech & Focus)
@@ -52,7 +52,7 @@
 - **Audio & Creative**：Synthesizer V Studio 2 Pro, Digital Audio Production, Multi-modal ACGN Pipeline
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/divider.svg" alt="divider" width="100%" />
 </p>
 
 #### 📫 联络与社交索引 (Connect)
@@ -76,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/tousatoshi/tousatoshi@main/assets/divider.svg" alt="divider" width="100%" />
 </p>
 
 <div align="center">
